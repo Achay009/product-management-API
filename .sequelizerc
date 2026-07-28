@@ -1,0 +1,10 @@
+const path = require("path");
+
+//This is for the sequelise command , it is to tell sequelise where the files 
+// for running migrations and seeds are
+module.exports = {
+  config: path.resolve("src", "config", "config.cjs"),
+  "models-path": path.resolve("src", "models"),
+  "migrations-path": path.resolve("src", "migrations"),
+  "seeders-path": path.resolve("src", "seeders"),
+};
